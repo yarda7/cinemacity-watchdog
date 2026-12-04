@@ -1,50 +1,6 @@
 {
- "updated": "2026-11-26T16:46:33",
+ "updated": "2026-12-04T06:53:25",
  "events": {
-  "280340": {
-   "id": "280340",
-   "film": "Duna",
-   "filmLink": "https://www.cinemacity.cz/films/duna/6377s2r1",
-   "cinema": "Praha Flora, OC FLORA",
-   "cinemaId": "1052",
-   "datetime": "2026-12-03T17:00:00",
-   "auditorium": "IMAX VOLVO",
-   "attrs": [
-    "12-plus",
-    "3d",
-    "action",
-    "adventure",
-    "drama",
-    "first-subbed-lang-cs",
-    "imax",
-    "sci-fi",
-    "subbed"
-   ],
-   "booking": "https://tickets.cinemacity.cz/order/280340",
-   "soldOut": false
-  },
-  "280345": {
-   "id": "280345",
-   "film": "Duna: Část druhá",
-   "filmLink": "https://www.cinemacity.cz/films/duna-cast-druha/6377s2r2",
-   "cinema": "Praha Flora, OC FLORA",
-   "cinemaId": "1052",
-   "datetime": "2026-12-03T20:20:00",
-   "auditorium": "IMAX VOLVO",
-   "attrs": [
-    "12-plus",
-    "2d",
-    "action",
-    "adventure",
-    "drama",
-    "first-subbed-lang-cs",
-    "imax",
-    "sci-fi",
-    "subbed"
-   ],
-   "booking": "https://tickets.cinemacity.cz/order/280345",
-   "soldOut": false
-  },
   "280331": {
    "id": "280331",
    "film": "Maraton: Duna: Část první & Část druhá",
